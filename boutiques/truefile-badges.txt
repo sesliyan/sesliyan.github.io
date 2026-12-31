@@ -1,0 +1,9 @@
+truefile-badges-v1
+initial=lifetime
+order=lifetime,yearly,monthly
+recommended=lifetime
+label=best
+accent=gold
+annual_savings=false
+lifetime_discount=false
+countdown=false
