@@ -1,0 +1,14 @@
+truespyhome-badges-v1
+order=weekly,monthly,yearly,lifetime
+initial=weekly
+recommended=lifetime
+label=best
+accent=gold
+annual_savings=false
+lifetime_discount=false
+countdown=false
+weekly_visible=true
+monthly_visible=false
+yearly_visible=false
+lifetime_visible=false
+weekly_trial=false
