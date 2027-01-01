@@ -11,4 +11,4 @@ weekly_visible=true
 monthly_visible=false
 yearly_visible=false
 lifetime_visible=false
-weekly_trial=false
+weekly_trial=true
